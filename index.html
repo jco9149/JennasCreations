@@ -1,0 +1,157 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="A graduate graphic design portfolio featuring sample work in brand identity, editorial design, and typography.">
+<title>Jenna Dailey — Graphic Design Portfolio</title>
+<style>
+:root{color-scheme:light;--paper:#f6f5ef;--ink:#19231c;--line:#b9beb3;--green:#d8ef80}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.55 Arial,sans-serif}a{color:inherit;text-underline-offset:.25em}a:focus-visible,summary:focus-visible{outline:3px solid #367347;outline-offset:5px}.wrap{width:min(1240px,90%);margin:auto}.top,.foot{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1.15rem 0;border-block-end:1px solid var(--line)}nav{display:flex;flex-wrap:wrap;gap:clamp(.65rem,3vw,2.3rem)}nav a,.wordmark{text-decoration:none}nav a:hover{text-decoration:underline}.wordmark{font-weight:850;letter-spacing:-.04em}.mark{display:inline-block;background:var(--ink);color:var(--green);border-radius:50%;text-align:center;width:1.55rem;margin-right:.4rem}.hero{display:grid;grid-template-columns:1fr .41fr;align-items:end;gap:2rem;padding:clamp(4rem,10vw,9rem) 0 clamp(3rem,7vw,6rem)}.label{font:700 .82rem/1.4 monospace;text-transform:uppercase;letter-spacing:.1em}.hero h1{font-size:clamp(3.2rem,9vw,9rem);line-height:.83;letter-spacing:-.085em;margin:.16em 0 0}.hero h1 em{font:italic .94em/.9 Georgia,serif;letter-spacing:-.09em}.intro{max-width:31ch;margin-bottom:.15rem}.intro a{display:inline-block;margin-top:.35rem;font-weight:700}.rule{border-top:1px solid var(--line);padding-top:.9rem;display:flex;justify-content:space-between;gap:1rem;align-items:baseline;margin-bottom:1.2rem}.rule h2{font-size:clamp(1.6rem,4vw,2.3rem);letter-spacing:-.06em;margin:0}.rule span{color:#475448}.projects{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2.8rem 1.35rem}.project:first-child{grid-column:1/-1}.art{display:grid;place-items:center;overflow:hidden;isolation:isolate;container-type:inline-size;aspect-ratio:1.45}.art--sunday{background:radial-gradient(ellipse at 26% 21%,#f5ae78,#e88a5c 62%,#c9603c);aspect-ratio:2.4}.prints{position:relative;width:65%;height:86%;display:flex;align-items:center;justify-content:center}.poster{box-shadow:1cqw 1.3cqw 2.3cqw #57200a55;display:grid;align-content:space-between;overflow:hidden}.sunday{width:44%;height:88%;background:#f5db75;color:#a02f21;transform:rotate(-11deg);padding:2.2cqw;z-index:1}.sunday strong{font:900 7.1cqw/.69 Georgia,serif;letter-spacing:-.13em}.poster small{font:700 clamp(.45rem,1.15cqw,.9rem)/1.2 monospace;letter-spacing:.06em}.sun{display:block;border-radius:50% 50% 0 0;background:#be3920;height:5.4cqw;width:10.8cqw;justify-self:end}.market{width:37%;height:79%;background:#a33328;color:#ffe184;transform:translateX(-6%) rotate(13deg);padding:2cqw}.market b{font:italic 6.2cqw/.75 Georgia,serif;letter-spacing:-.08em}.art--margins{background:#b9c8f1}.book{display:flex;width:70%;height:60%;transform:rotate(-10deg);box-shadow:2cqw 3cqw 5cqw #17234c56}.book div{width:50%;padding:3cqw;display:grid;align-content:space-between}.cover{background:#233783;color:#eef0ff}.cover strong{font:900 10.5cqw/.84 Arial,sans-serif;letter-spacing:-.1em}.book .spread{background:linear-gradient(90deg,#ccd0df,#f5f2e9 18%);color:#233783}.spread i{height:17cqw;background:repeating-linear-gradient(0deg,#233783 0 1px,transparent 1px 2.7cqw);transform:skewY(-12deg)}.art--afterimage{background:#452d72}.flyer{width:55%;height:80%;background:#f0a3d0;color:#281247;transform:rotate(11deg);padding:4cqw;box-shadow:2cqw 3cqw 6cqw #160b30aa;display:grid;align-content:space-between;position:relative}.flyer strong{font:950 13.4cqw/.67 Arial,sans-serif;letter-spacing:-.105em;z-index:1}.orbit{position:absolute;inset:27% 17%;border:1.5cqw double currentColor;border-radius:50%;transform:rotate(-35deg) scaleX(.7);opacity:.5}.flyer small,.book small{font:700 2.1cqw/1.2 monospace}details{border-bottom:1px solid var(--line)}summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:1fr auto;column-gap:1rem;padding:.8rem 0 1rem}summary::-webkit-details-marker{display:none}summary::after{content:'+';grid-column:2;grid-row:1/3;align-self:center;font-size:1.6rem}details[open] summary::after{content:'−'}summary:hover .title{text-decoration:underline;text-underline-offset:.15em}.title{font-size:1.55rem;font-weight:750;letter-spacing:-.05em}.type{grid-column:1;color:#475448;font-size:.92rem}.case{padding:0 0 1.3rem;max-width:64ch}.case p{margin:.55rem 0}.about{margin-top:clamp(4rem,10vw,8rem);background:var(--green);padding:clamp(2rem,6vw,5rem);display:grid;grid-template-columns:1fr 1fr;gap:1.8rem}.about h2,.contact h2{font-size:clamp(2.6rem,6vw,5.7rem);line-height:.95;letter-spacing:-.075em;margin:.25em 0}.about p{max-width:49ch}.contact{padding:clamp(3rem,8vw,7rem) 0}.contact a{display:inline-block;margin-top:1rem;font-weight:bold}.foot{border-block:1px solid var(--line) 0;font-size:.9rem}.foot p{margin:0}@media(max-width:680px){.hero,.projects,.about{grid-template-columns:1fr}.hero{gap:1rem}.hero h1{font-size:clamp(3.2rem,12vw,5.7rem)}.project:first-child{grid-column:auto}.art--sunday{aspect-ratio:1.45}.prints{width:89%}.rule{align-items:start}.top{gap:.4rem}.foot{flex-wrap:wrap}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.more{margin-top:clamp(3rem,7vw,6rem)}
+.carousel-controls{display:flex;flex-wrap:wrap;align-items:center;gap:.65rem;margin-top:1rem}
+.carousel-controls button{font:inherit;color:var(--ink);background:transparent;border:1px solid var(--ink);border-radius:2rem;padding:.45rem 1rem;cursor:pointer}
+.carousel-controls button:hover{background:var(--green)}
+.carousel-controls button:focus-visible{outline:3px solid #367347;outline-offset:4px}
+.carousel-count{min-width:4.5rem;text-align:center;font-variant-numeric:tabular-nums}
+.carousel-slide{margin:0}.carousel-slide figcaption{padding:.8rem 0;border-bottom:1px solid var(--line)}.carousel-slide figcaption p{margin:.3rem 0;max-width:63ch}
+.carousel-art{display:grid;place-items:center;text-align:center;min-height:270px;aspect-ratio:2.5;padding:1rem;overflow:hidden}
+.carousel-art strong{font-size:clamp(3rem,10vw,8rem);line-height:.8;letter-spacing:-.08em}
+.carousel-art small{display:block;margin-top:1.1rem;font:700 .85rem monospace;letter-spacing:.13em}
+.carousel-art--rind{background:#ffc15b;color:#482913}.carousel-art--rind div{background:#fff2b8;padding:1.45rem clamp(1rem,8vw,6rem);border-radius:48%;transform:rotate(-7deg);border:3px double}
+.carousel-art--night{background:#141838;color:#b7cfff}.carousel-art--night div{border:1px solid;padding:1.65rem clamp(1rem,6vw,5rem);border-radius:50%}.carousel-art--night strong{font-family:Georgia,serif;font-style:italic;font-weight:400}
+.carousel-art--fold{background:#d9ef82;color:#1a331c}.carousel-art--fold div{transform:rotate(-7deg);border-block:3px solid;padding:1.1rem}.carousel-art--fold strong{letter-spacing:.04em}
+
+.carousel-controls[hidden],.carousel-slide[hidden]{display:none}.image-slot{position:relative}
+.image-slot > img.portfolio-image{position:absolute;inset:0;width:100%;height:100%;display:block;object-fit:contain;background:var(--paper)}
+.image-slot:has(> img.portfolio-image) > [role="img"]{display:none}
+.video-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.35rem}
+.video-slot{display:grid;place-items:center;aspect-ratio:16/9;background:#e8ebe2;border:1px solid var(--line);position:relative}
+.video-slot p{margin:0;color:#475448}
+.video-slot video{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#19231c}
+.video-slot:has(> video) > p{display:none}
+@media(max-width:680px){.video-grid{grid-template-columns:1fr}}
+.profile-photo{display:grid;place-items:center;position:relative;width:clamp(5rem,11vw,9rem);aspect-ratio:1;border-radius:50%;overflow:hidden;background:var(--green);color:var(--ink);grid-column:1/-1;justify-self:center;margin:0;font:700 clamp(1.4rem,3vw,2.5rem)/1 Georgia,serif}
+.profile-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.profile-photo:has(> img) > span{display:none}
+</style>
+</head>
+<body>
+<header class="wrap top" id="top"><a class="wordmark" href="#top"><span class="mark" aria-hidden="true">✳</span>Jennas Creations</a><nav aria-label="Main navigation"><a href="#work">Work</a><a href="#more-work">Creations</a><a href="#about">About</a><a href="#contact">Contact</a></nav></header>
+<main class="wrap">
+<section class="hero" aria-labelledby="hero">
+    <div class="profile-photo">
+  <img src="assets/headShot.jpg" alt="Portrait of Jenna Dailey" width="144" height="144">
+ 
+  <span aria-hidden="true">JD</span>
+</div><div><p class="label">Jenna Dailey / ShowCase portfolio</p><h1 id="hero">Graphic<br><em>designer.</em></h1></div><div class="intro"><p>I’m a recent graphic design graduate interested in visual identities, expressive typography, and how ideas take shape in print.</p><a href="#work">Explore selected work</a></div></section>
+<section id="work" aria-labelledby="work-title"><div class="rule"><h2 id="work-title">Selected work</h2><span class="label">Sample projects</span></div>
+ 
+    <div class="projects">
+<article class="project"><div class="art art--sunday image-slot">
+  Add your image by uncommenting this tag and updating src and alt.
+  <img class="portfolio-image" src="assets/IMG_1.jpeg" alt="Describe the project image">
+ 
+  <div class="prints" role="img" aria-label="Overlapping golden yellow and terracotta posters for Sunday Market"><div class="poster sunday"><small>FRESH FINDS / EVERY SUNDAY</small><strong>Sunday<br>Market</strong><span class="sun"></span></div><div class="poster market"><small>THE NEIGHBORHOOD MARKET</small><b>Good<br>things<br>grow.</b><small>SEASONAL &amp; LOCAL</small></div></div></div><details><summary><span class="title">Cat Breed</span><span class="type">Concept project</span></summary><div class="case"><p><b>Brief.</b>A poster on differnect cat breeds and statistics created on canva. <canvas></canvas>.</p></div></details></article>
+<article class="project"><div class="art art--margins image-slot">
+  Add your image by uncommenting this tag and updating src and alt.
+  <img class="portfolio-image" src="assets/IMG_2.jpeg" alt="Describe the project image">
+ 
+  <div class="book" role="img" aria-label="Open blue and cream editorial publication with an angled line pattern"><div class="cover"><small>INDEPENDENT PUBLICATION</small><strong>In the<br>mar&shy;gins</strong><small>NOTES ON PUBLIC SPACE</small></div><div class="spread"><small>ON THE EDGE OF THE PAGE</small><i></i><small>SPACES WE PASS THROUGH</small></div></div></div><details><summary><span class="title">Midnight</span><span class="type">Concept project</span></summary><div class="case"><p><b>Brief.</b> Digital art created in procreate .</p></div></details></article>
+<article class="project"><div class="art art--afterimage image-slot">
+  Add your image by uncommenting this tag and updating src and alt.
+  <img class="portfolio-image" src="assets/IMG_3.jpeg" alt="Describe the project image">
+ 
+  <div class="flyer" role="img" aria-label="Pink Afterimage typographic poster on a deep violet background"><small>EXPERIMENTAL FILM PROGRAM</small><strong>After<br>image</strong><div class="orbit"></div><small>LIGHT / MOTION / MEMORY</small></div></div><details><summary><span class="title">Mischief</span><span class="type">Concept project</span></summary><div class="case"><p><b>Brief.</b> Digital art created in procreate wiht various brushes and halftone effects.</p></div></details></article>
+</div></section>
+
+<section id="more-work" class="more" aria-labelledby="more-title" aria-roledescription="carousel">
+<div class="rule"><h2 id="more-title">Personal Work</h2><span class="label">Passion Projects</span></div>
+<figure class="carousel-slide">
+<div class="carousel-art carousel-art--rind image-slot">
+  Add your image by uncommenting this tag and updating src and alt.
+  <img class="portfolio-image" src="assets/IMG_4.jpeg" alt="Describe the project image">
+ 
+  <div role="img" aria-label="Cream oval Rind label against a citrus-orange background"><strong>Rind</strong><small>BITTER ORANGE SODA</small></div></div>
+<figcaption><span class="title">Colorfest</span><div class="type">Bernhemim Colorfest Mockup</div><p>A poster for bernheims colorfest using photoshop and procreate.</p></figcaption>
+</figure>
+<figure class="carousel-slide">
+<div class="carousel-art carousel-art--night image-slot">
+  Add your image by uncommenting this tag and updating src and alt.
+  <img class="portfolio-image" src="assets/IMG_5.jpeg" alt="Describe the project image">
+ 
+  <div role="img" aria-label="Pale blue Night Swim lettering inside an oval on a midnight-blue background"><strong>Night Swim</strong><small>AFTER DARK AT THE POOL</small></div></div>
+<figcaption><span class="title">Serenity</span><div class="type">Wallpaper</div><p>A wallpaper created in procreate using the available brushes.</p></figcaption>
+</figure>
+<figure class="carousel-slide">
+<div class="carousel-art carousel-art--fold image-slot">
+  Add your image by uncommenting this tag and updating src and alt.
+  <img class="portfolio-image" src="assets/IMG_6.jpeg" alt="Describe the project image">
+ 
+  <div role="img" aria-label="Dark green FOLD lettering on a lime workshop print"><strong>FOLD</strong><small>PAPER WORKSHOP</small></div></div>
+
+  <figcaption><span class="title">Familiar with Magic</span><div class="type">Magic Cat</div><p>A workshop print where a strict typographic grid and a tilted composition suggest the tension in folded paper.</p></figcaption>
+</figure>
+<figure class="carousel-slide">
+<div class="carousel-art carousel-art--fold image-slot">
+  Add your image by uncommenting this tag and updating src and alt.
+  <img class="portfolio-image" src="assets/IMG_7.jpeg" alt="Describe the project image">
+ 
+  <div role="img" aria-label="Dark green FOLD lettering on a lime workshop print"><strong>FOLD</strong><small>PAPER WORKSHOP</small></div></div>
+
+  <figcaption><span class="title">Y2K Gamer Tag</span><div class="type">Emo 2000's</div><p>Digital art gamer tag created in procreate wiht various burshes.</p></figcaption>
+</figure>
+<div class="carousel-controls" hidden>
+<button type="button" data-step="-1">Previous</button>
+<span class="carousel-count" role="status" aria-live="polite" aria-atomic="true"></span>
+<button type="button" data-step="1">Next</button>
+</div>
+</section>
+<section id="video-work" class="more" aria-labelledby="video-title">
+  <div class="rule"><h2 id="video-title">Videos</h2></div>
+  <div class="video-grid">
+    <div class="video-slot">
+      <video controls playsinline preload="metadata" src="assets/VIDEO_1.mp4" aria-label="Video project 1"></video>
+     
+      <p>Take a break: Digital anaimation on procreate</p>
+    </div>
+    <div class="video-slot">
+      <video controls playsinline preload="metadata" src="assets/VIDEO_2.mp4" aria-label="Video project 2"></video>
+     
+      <p>Newgrounds Death Rugby: An animated lyric video using stock video, and hand drawn art.</p>
+    </div>
+  </div>
+</section>
+<section class="about" id="about"><div><span class="label">About</span><h2>Hi, I’m<br>Jenna Dailey.</h2></div><div><p>I’m a recent graphic design graduate drawn to projects where typography does more than carry the words. I enjoy exploring ideas on paper and testing how a design holds up across formats.</p><p>I’m interested in junior design roles and collaborations in branding, editorial, and print.</p></div></section>
+<section class="contact" id="contact"><span class="label">Contact</span><h2>Let’s talk design.</h2><a href="mailto:kitty152@icloud.com">kitty152@icloud.com</a></section>
+</main>
+<footer class="wrap foot"><p>Jennas Creations · Graphic design portfolio</p><a href="#top">Back to top</a></footer>
+
+<script>
+const moreWork = document.querySelector('#more-work');
+const slides = Array.from(moreWork.querySelectorAll('.carousel-slide'));
+const controls = moreWork.querySelector('.carousel-controls');
+const count = controls.querySelector('.carousel-count');
+let currentSlide = 0;
+
+function showSlide(index) {
+  currentSlide = (index + slides.length) % slides.length;
+  slides.forEach((slide, position) => {
+    slide.hidden = position !== currentSlide;
+  });
+  const title = slides[currentSlide].querySelector('.title').textContent;
+  count.textContent = (currentSlide + 1) + ' of ' + slides.length;
+  count.setAttribute('aria-label', count.textContent + ', ' + title);
+}
+
+controls.querySelectorAll('button').forEach(button => {
+  button.addEventListener('click', () => {
+    showSlide(currentSlide + Number(button.dataset.step));
+  });
+});
+showSlide(0);
+controls.hidden = false;
+</script>
+</body>
+</html>
